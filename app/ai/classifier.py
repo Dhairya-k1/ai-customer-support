@@ -24,7 +24,7 @@ Set needs_human to true when the customer:
 - asks about a topic none of the sections cover
 
 Write the acknowledgement in the customer's language. Greet them, thank them for the message,
-say that a colleague replies within one business day, and sign off with "Harbor & Pine support".
+say that a colleague replies within one business day, and sign off with "Alex corporation support".
 Never mention AI.
 """
 
